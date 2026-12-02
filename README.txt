@@ -5,6 +5,7 @@ Archivos:
 - styles.css: diseño adaptable a móviles y escritorio.
 - script.js: menú móvil y enlaces de WhatsApp.
 - favicon.svg: icono SG que aparece en la pestaña del navegador.
+- piernas.jpeg: fotografía usada en la portada.
 
 ANTES DE PUBLICAR
 1. Abre script.js.
@@ -12,7 +13,7 @@ ANTES DE PUBLICAR
    Ejemplo de formato chileno: 56912345678 (es solo un ejemplo, no es el número de Sandra).
 3. Confirma los servicios reales, los precios, horarios y el texto de presentación.
 4. Confirma qué prestaciones de cuidado podal ofrece y cómo corresponde describirlas según su formación y habilitación. La web usa por ahora el término general “cuidado podal”.
-5. Sustituye la composición decorativa de la portada por fotografías reales de Sandra o de su espacio, si ella autoriza su uso.
+5. Confirma que la fotografía de portada está autorizada para publicarse.
 
 PROBAR LOCALMENTE
 Abre index.html en un navegador. Los botones de WhatsApp mostrarán un aviso hasta que configures el número en script.js.
