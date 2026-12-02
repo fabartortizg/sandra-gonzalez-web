@@ -11,3 +11,6 @@
 .hero-art .art-leaf{z-index:3;pointer-events:none}
 @media(max-width:850px){.hero-art{transform:none}}
 @media(max-width:650px){.hero-art{height:clamp(350px,95vw,430px);margin:0;transform:none}}
+.footer-credit{display:flex;flex-direction:column;gap:3px;font-size:10px;color:var(--muted)}
+.footer-credit a{color:var(--rose-dark);font-weight:600}
+@media(max-width:650px){.site-footer>.footer-credit{order:2;width:100%;text-align:left}.site-footer>span{order:4}}
