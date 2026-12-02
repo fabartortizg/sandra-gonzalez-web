@@ -11,6 +11,8 @@
 .hero-art .art-leaf{z-index:3;pointer-events:none}
 @media(max-width:850px){.hero-art{transform:none}}
 @media(max-width:650px){.hero-art{height:clamp(350px,95vw,430px);margin:0;transform:none}}
-.footer-credit{display:flex;flex-direction:column;gap:3px;font-size:10px;color:var(--muted)}
-.footer-credit a{color:var(--rose-dark);font-weight:600}
-@media(max-width:650px){.site-footer>.footer-credit{order:2;width:100%;text-align:left}.site-footer>span{order:4}}
+.site-footer.creator-footer{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:32px 7.5%;text-align:center}
+.creator-name{font:500 18px var(--serif)}
+.creator-description,.creator-copyright{font-size:10px;color:var(--muted)}
+.creator-link{font-size:11px;color:var(--rose-dark);font-weight:600}
+.creator-link:hover{text-decoration:underline}
